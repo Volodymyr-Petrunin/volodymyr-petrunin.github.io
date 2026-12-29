@@ -12,11 +12,11 @@
 }
 
 .menu-nav {
-    display: none;
     position: absolute;
     top: 100%;
     right: 0;
     list-style: none;
+    margin-top: 0.5rem;
     
     background-color: var(--surface);
     box-shadow: 0 8px 24px rgb(255 49 46 / 25%);
@@ -31,10 +31,6 @@
 #menu-button {
     opacity: 0;
     position: absolute;
-}
-
-.menu-button:checked + .menu-nav {
-    display: block;
 }
 
 .menu {
