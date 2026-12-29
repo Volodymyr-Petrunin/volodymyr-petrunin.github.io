@@ -1,0 +1,66 @@
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+section {
+    padding: 4rem 0;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+main a {
+    color: var(--accent);
+}
+
+.route {
+    list-style: none;
+    border-left: 2px solid var(--border);
+}
+
+.route-point {
+    position: relative;
+    padding: 0 0 2.5rem 2rem;
+}
+
+.route-point::before {
+    content: "";            /* without it nothing is drawn */
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--border);
+    top: 50%;
+    left: -7px;
+    transform: translateY(-50%);
+}
+
+.route-point-next::before {
+    background-color: var(--accent);
+}
+
+.route-year,
+.route-place {
+    color: var(--muted);
+}
+
+.route-point-next .route-year,
+.route-point-next .route-place {
+    color: var(--accent);
+}
+
+.route-year {
+    font-size: 1.25rem;
+}
+
+.route-place {
+    font-size: 1.125rem;
+}
+
+.route-point-next .route-year {
+    font-weight: bold;
+}

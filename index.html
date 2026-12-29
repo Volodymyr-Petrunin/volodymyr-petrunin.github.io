@@ -3,17 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
     <title>Volodymyr Petrunin - Backend developer</title>
+    
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/menu.css">
     <link rel="stylesheet" href="css/sections.css">
     <link rel="stylesheet" href="css/animations.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap">
 </head>
-<body class="bebas-neue-regular">
+<body>
 
 <!-- Menu  -->
 <header>
-    <h1>Volodymyr Petrunin - Backend Developer</h1>
+    <h1>Volodymyr Petrunin</h1>
+    <p>Backend Developer</p>
     <div class="menu-wrapper">
         <label class="menu-label" for="menu-button">Menu</label>
         <input type="checkbox" class="menu-button" id="menu-button">
@@ -52,27 +59,133 @@
 
 <!--Experience Section -->
 <section id="experience">
-    
+    <div class="container">
+        <h2>Experience</h2>
+        <ol class="route">
+            <li class="route-point">
+                <span class="route-year">2023 – 2024</span>
+                <h3>Java Spring mentoring programme</h3>
+                <p class="route-place">FoxmindEd · Remote</p>
+                <p>Learned Java and Spring with a mentor, in parallel with gymnasium.</p>
+            </li>
+            <li class="route-point">
+                <span class="route-year">Jan – Oct 2024</span>
+                <h3>Trainee / Junior Java Developer</h3>
+                <p class="route-place">Treasure House of Projects · Remote</p>
+                <p>Found out why the team's test pipeline had stopped working, then fixed bugs and shipped features to production.</p>
+            </li>
+            <li class="route-point">
+                <span class="route-year">Jan – Jul 2025</span>
+                <h3>Java Developer &amp; Mentor</h3>
+                <p class="route-place">Freelance · Remote</p>
+                <p>Helped university students with their Spring web projects.</p>
+            </li>
+            <li class="route-point">
+                <span class="route-year">Sep 2025 – Jun 2026</span>
+                <h3>Boat Polisher &amp; self-initiated developer</h3>
+                <p class="route-place">Bright Finish Europe AB · Kungsbacka</p>
+                <p>Built a time-tracking system for my department on my own initiative. It became the first version of AquaTrack.</p>
+            </li>
+            <li class="route-point">
+                <span class="route-year">2026 – present</span>
+                <h3>C# Backend Developer studies</h3>
+                <p class="route-place">Uddevalla Yrkeshögskola</p>
+                <p>Learning C# and .NET on top of my Java background.</p>
+            </li>
+            <li class="route-point route-point-next">
+                <span class="route-year">Dec 2027 – Apr 2028</span>
+                <h3>Next stop: LIA</h3>
+                <p>Maybe at your company?</p>
+            </li>
+        </ol>
+    </div>
 </section>
 
-<!--Projects Section -->
+<!-- AquaTrack Section -->
 <section id="aqua-track">
-    
+    <div class="container">
+        <h2>AquaTrack</h2>
+        <p>An operations platform for boatyards, live since September 2026. I design and run it, and direct Claude Code, which writes the code under my rules.</p>
+        <ul class="stats">
+            <li class="stat">
+                <span class="stat-number">16</span>
+                <span class="stat-label">modules in one system</span>
+            </li>
+            <li class="stat">
+                <span class="stat-number">15 min</span>
+                <span class="stat-label">for a month-end time report, down from 1–1.5 hours</span>
+            </li>
+            <li class="stat">
+                <span class="stat-number">9 days</span>
+                <span class="stat-label">from customer feedback to production</span>
+            </li>
+        </ul>
+        <a href="https://aqua-track.work/" target="_blank">Visit AquaTrack</a>
+    </div>
 </section>
 
-<!--Skills Section -->
+<!-- Skills Section -->
 <section id="skills">
-    
+    <div class="container">
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill-group">
+                <h3>Backend</h3>
+                <ul>
+                    <li>Java</li>
+                    <li>Spring Boot</li>
+                    <li>Spring Security</li>
+                    <li>JPA / Hibernate</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Data &amp; security</h3>
+                <ul>
+                    <li>PostgreSQL</li>
+                    <li>SQL Server</li>
+                    <li>Flyway</li>
+                    <li>Keycloak</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>Testing</h3>
+                <ul>
+                    <li>JUnit 5</li>
+                    <li>Mockito</li>
+                    <li>Testcontainers</li>
+                    <li>Selenium</li>
+                </ul>
+            </div>
+            <div class="skill-group">
+                <h3>DevOps</h3>
+                <ul>
+                    <li>Docker</li>
+                    <li>GitHub Actions</li>
+                    <li>Linux</li>
+                    <li>Cloudflare</li>
+                </ul>
+            </div>
+            <div class="skill-group skill-group-main">
+                <h3>Learning now</h3>
+                <ul>
+                    <li>C#</li>
+                    <li>.NET</li>
+                </ul>
+            </div>
+        </div>
+    </div>
 </section>
 
-<!--LIA Section -->
+<!-- LIA Section -->
 <section id="lia">
     <div class="container">
-        <h2>My LIA</h2>
-        <p>LIA means "Lärande i arbete", learning at work. It is the part of my education where
-            I practise at a company and work with real tasks.
-        </p>
-        <p>My first LIA starts on 2027/12/13 and ends on 2028/04/28.</p>
+        <h2>Looking for LIA</h2>
+        <p>I am looking for a LIA placement as a C# backend developer.</p>
+        <p class="lia-dates">13 December 2027 – 28 April 2028</p>
+        <ul class="contacts">
+            <li><a href="https://www.linkedin.com/in/volodymyr-petrunin/">LinkedIn</a></li>
+            <li><a href="https://github.com/Volodymyr-Petrunin">GitHub</a></li>
+        </ul>
     </div>
 </section>
 

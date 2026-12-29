@@ -1,6 +1,4 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
-
-:root {
+﻿:root {
     /* palette */
     --porcelain: #fffffa;
     --silver: #b5b3ba;
@@ -11,12 +9,12 @@
 
     /* roles */
     --bg: var(--black);
-    --surface: var(--graphite);     /* cards and menu */
+    --surface: var(--graphite); /* cards and menu */
     --border: var(--charcoal);
     --text: var(--porcelain);
     --text-muted: var(--silver);
     --accent: var(--cinnabar);
-    --on-accent: var(--black);      /* text on red */
+    --on-accent: var(--black); /* text on red */
 }
 
 * {
@@ -25,10 +23,11 @@
     padding: 0;
 }
 
-.bebas-neue-regular {
-    font-family: "Bebas Neue", sans-serif;
-    font-weight: 400;
-    font-style: normal;
+
+h1, h2, h3, .menu-label, .route-year, .stat-number {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 600;
+    line-height: 1.2;
 }
 
 header {
@@ -41,10 +40,15 @@ header {
 }
 
 body {
-  margin: 0;
-  padding: 0;
-  background-color: var(--bg);
-  color: var(--text);
+    font-family: "Barlow", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    
+    margin: 0;
+    padding: 0;
+    
+    background-color: var(--bg);
+    color: var(--text);
 }
 
 img {
