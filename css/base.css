@@ -1,0 +1,39 @@
+﻿@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+:root {
+    /* palette */
+    --porcelain: #fffffa;
+    --silver: #b5b3ba;
+    --charcoal: #515052;
+    --graphite: #333138;
+    --black: #000103;
+    --cinnabar: #ff312e;
+
+    /* roles */
+    --bg: var(--black);
+    --surface: var(--graphite);     /* cards and menu */
+    --border: var(--charcoal);
+    --text: var(--porcelain);
+    --text-muted: var(--silver);
+    --accent: var(--cinnabar);
+    --on-accent: var(--black);      /* text on red */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.bebas-neue-regular {
+    font-family: "Bebas Neue", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg);
+  color: var(--text);
+}

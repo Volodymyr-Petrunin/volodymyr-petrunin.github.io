@@ -2,11 +2,32 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Volodymyr Petrunin - Backend developer</title>
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/menu.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/animations.css">
 </head>
-<body>
+<body class="bebas-neue-regular">
 
+<!-- Menu  -->
+<header>
+    <label for="menu-button">Menu</label>
+    <input type="checkbox" class="menu-button" id="menu-button">
+        <nav class="menu-nav">
+            <ul class="menu">
+                <li><a href="#about-me">About me</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#aqua-track">AquaTrack</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#lia">LIA</a></li>
+            </ul>
+        </nav>
+</header>
+
+<!-- About Me Section -->
+<section id="about-me">
     <div class="container header">
         <h1>Volodymyr Petrunin</h1>
         <p>Java Backend Developer, studying C# and .NET</p>
@@ -17,28 +38,32 @@
             <img src="https://avatars.githubusercontent.com/u/160131890?v=4" alt="Portrait of Volodymyr Petrunin">
         </a>
     </div>
-    
+
     <div class="container">
         <h2>About me</h2>
         <p>I study to become a C# backend developer at Uddevalla Yrkeshögskola.
             Before this I worked as a backend developer with Java and Spring Boot.
         </p>
     </div>
+</section>
 
-    <div class="container">
-        <h2>My three best qualities</h2>
-        <ul>
-            <li>I learn on my own. Outside school I am building my own projects.</li>
-            <li>I test my work. I want to see that the code really works, not just that it builds.</li>
-            <li>I can explain things. (i guess)</li>
-        </ul>
-    </div>
+<!--Experience Section -->
+<section id="experience">
     
-    <div class="container">
-        <h2>What I want to learn</h2>
-        <p>I want to get good at C# and .NET and learn how to build a complete web application.</p>
-    </div>
+</section>
+
+<!--Projects Section -->
+<section id="aqua-track">
     
+</section>
+
+<!--Skills Section -->
+<section id="skills">
+    
+</section>
+
+<!--LIA Section -->
+<section id="lia">
     <div class="container">
         <h2>My LIA</h2>
         <p>LIA means "Lärande i arbete", learning at work. It is the part of my education where
@@ -46,5 +71,7 @@
         </p>
         <p>My first LIA starts on 2027/12/13 and ends on 2028/04/28.</p>
     </div>
+</section>
+
 </body>
 </html>
