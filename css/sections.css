@@ -1,0 +1,135 @@
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.about {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.about-text {
+    flex: 1 1 300px;   /* grows, but wraps when narrower than 300px */
+}
+
+.portrait {
+    width: 200px;
+    border: 2px solid var(--border);
+    border-color: transparent;
+    transition: border-color 0.3s ease;
+}
+
+.portrait:hover {
+    border-color: var(--accent);
+}
+
+section {
+    padding: 2rem 0;
+}
+
+section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+
+main a {
+    color: var(--accent);
+}
+
+.route {
+    list-style: none;
+    border-left: 2px solid var(--border);
+}
+
+.route-point {
+    position: relative;
+    padding: 0 0 1.5rem 2rem;
+}
+
+.route-point::before {
+    top: 0.5rem
+    content: "";
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: var(--border);
+    top: 50%;
+    left: -8px;
+}
+
+.route-point-next::before {
+    background-color: var(--accent);
+}
+
+.route-year,
+.route-place {
+    color: var(--text-muted);
+}
+
+.route-point-next .route-year,
+.route-point-next .route-place {
+    color: var(--accent);
+}
+
+.route-year {
+    font-size: 1.25rem;
+}
+
+.route-place {
+    font-size: 1.125rem;
+}
+
+.route-point-next .route-year {
+    font-weight: bold;
+}
+
+.stats,
+.skills,
+.contacts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.stats,
+.contacts,
+.skill-group ul {
+    list-style: none;
+}
+
+.stats {
+    margin: 1.5rem 0;
+}
+
+.stat {
+    flex: 1 1 200px;
+    border-top: 2px solid var(--border);
+    padding-top: 0.75rem;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2.5rem;
+}
+
+.stat-label,
+.skill-group li {
+    color: var(--text-muted);
+}
+
+.skill-group {
+    flex: 1 1 140px;
+}
+
+.skill-group-main h3 {
+    color: var(--accent);
+}
+
+.lia-dates {
+    font-size: 1.5rem;
+    margin: 0.5rem 0 1rem;
+}

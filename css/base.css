@@ -1,0 +1,57 @@
+﻿:root {
+    /* palette */
+    --porcelain: #fffffa;
+    --silver: #b5b3ba;
+    --charcoal: #515052;
+    --graphite: #333138;
+    --black: #000103;
+    --cinnabar: #ff312e;
+
+    /* roles */
+    --bg: var(--black);
+    --surface: var(--graphite); /* cards and menu */
+    --border: var(--charcoal);
+    --text: var(--porcelain);
+    --text-muted: var(--silver);
+    --accent: var(--cinnabar);
+    --on-accent: var(--black); /* text on red */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+h1, h2, h3, .menu-label, .route-year, .stat-number {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+header {
+    background-color: var(--surface);
+    color: var(--text);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+body {
+    font-family: "Barlow", sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    
+    margin: 0;
+    padding: 0;
+    
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}

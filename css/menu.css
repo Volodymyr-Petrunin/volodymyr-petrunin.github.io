@@ -1,0 +1,57 @@
+﻿.menu-label {
+    padding: 0.5rem 3rem;
+    background-color: var(--accent);
+    color: var(--text);
+    cursor: pointer;
+    border-radius: 2px;
+    display: inline-block
+}
+
+.menu-wrapper {
+    position: relative;
+}
+
+.menu-nav {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    list-style: none;
+    margin-top: 0.5rem;
+    
+    background-color: var(--surface);
+    box-shadow: 0 8px 24px rgb(255 49 46 / 25%);
+    min-width: 10rem;
+    padding: 0.5rem;
+    
+    border-radius: 4px;
+    z-index: 1;
+    border: 1px solid var(--border);
+}
+
+#menu-button {
+    opacity: 0;
+    position: absolute;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;
+}
+
+.menu a {
+    color: var(--text);
+    text-decoration: none;
+    display: block;
+    padding: 0.5rem 1rem;
+}
+
+.menu a:hover,
+.menu a:focus,
+.menu-button:hover,
+.menu-button:focus {
+    background-color: var(--bg);
+}
