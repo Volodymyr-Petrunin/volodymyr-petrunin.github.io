@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
+
     <title>Volodymyr Petrunin - Backend developer</title>
-    
+
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/menu.css">
     <link rel="stylesheet" href="css/sections.css">
@@ -13,14 +13,17 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap">
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;600&display=swap">
 </head>
 <body>
 
 <!-- Menu  -->
 <header>
-    <h1>Volodymyr Petrunin</h1>
-    <p>Backend Developer</p>
+    <div class="brand">
+        <h1>Volodymyr Petrunin</h1>
+        <p>Backend Developer</p>
+    </div>
     <div class="menu-wrapper">
         <label class="menu-label" for="menu-button">Menu</label>
         <input type="checkbox" class="menu-button" id="menu-button">
@@ -36,20 +39,13 @@
     </div>
 </header>
 
+<main
 <!-- About Me Section -->
 <section id="about-me">
-    <div class="container">
-        
-        <p>Java Backend Developer, studying C# and .NET</p>
-    </div>
-
-    <div class="container">
+    <div class="container about">
         <a href="https://github.com/Volodymyr-Petrunin" target="_blank">
             <img src="https://avatars.githubusercontent.com/u/160131890?v=4" alt="Portrait of Volodymyr Petrunin">
         </a>
-    </div>
-
-    <div class="container">
         <h2>About me</h2>
         <p>I study to become a C# backend developer at Uddevalla Yrkeshögskola.
             Before this I worked as a backend developer with Java and Spring Boot.
@@ -72,7 +68,8 @@
                 <span class="route-year">Jan – Oct 2024</span>
                 <h3>Trainee / Junior Java Developer</h3>
                 <p class="route-place">Treasure House of Projects · Remote</p>
-                <p>Found out why the team's test pipeline had stopped working, then fixed bugs and shipped features to production.</p>
+                <p>Found out why the team's test pipeline had stopped working, then fixed bugs and shipped features to
+                    production.</p>
             </li>
             <li class="route-point">
                 <span class="route-year">Jan – Jul 2025</span>
@@ -84,7 +81,8 @@
                 <span class="route-year">Sep 2025 – Jun 2026</span>
                 <h3>Boat Polisher &amp; self-initiated developer</h3>
                 <p class="route-place">Bright Finish Europe AB · Kungsbacka</p>
-                <p>Built a time-tracking system for my department on my own initiative. It became the first version of AquaTrack.</p>
+                <p>Built a time-tracking system for my department on my own initiative. It became the first version of
+                    AquaTrack.</p>
             </li>
             <li class="route-point">
                 <span class="route-year">2026 – present</span>
@@ -105,7 +103,8 @@
 <section id="aqua-track">
     <div class="container">
         <h2>AquaTrack</h2>
-        <p>An operations platform for boatyards, live since September 2026. I design and run it, and direct Claude Code, which writes the code under my rules.</p>
+        <p>An operations platform for boatyards, live since September 2026. I design and run it, and direct Claude Code,
+            which writes the code under my rules.</p>
         <ul class="stats">
             <li class="stat">
                 <span class="stat-number">16</span>
@@ -188,6 +187,6 @@
         </ul>
     </div>
 </section>
-
+</main>
 </body>
 </html>
