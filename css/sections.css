@@ -1,5 +1,5 @@
 .container {
-    max-width: 960px;
+    max-width: 60rem;
     margin: 0 auto;
     padding: 0 1.5rem;
 }
@@ -12,13 +12,12 @@
 }
 
 .about-text {
-    flex: 1 1 300px;   /* grows, but wraps when narrower than 300px */
+    flex: 1 1 20rem; /* grows, but wraps when narrower than 300px */
 }
 
 .portrait {
-    width: 200px;
-    border: 2px solid var(--border);
-    border-color: transparent;
+    width: 12rem;
+    border: 2px solid transparent; /* invisible, turns red */
     transition: border-color 0.3s ease;
 }
 
@@ -50,16 +49,19 @@ main a {
 }
 
 .route-point::before {
-    top: 0.5rem
     content: "";
     position: absolute;
+    
+    top: 0.5rem;
+    left: -8px;
     width: 14px;
     height: 14px;
+    
     border-radius: 50%;
     background-color: var(--border);
-    top: 50%;
-    left: -8px;
 }
+
+/* ::Before work as pointer that this code must applays only to the first element */
 
 .route-point-next::before {
     background-color: var(--accent);
@@ -83,10 +85,6 @@ main a {
     font-size: 1.125rem;
 }
 
-.route-point-next .route-year {
-    font-weight: bold;
-}
-
 .stats,
 .skills,
 .contacts {
@@ -106,7 +104,7 @@ main a {
 }
 
 .stat {
-    flex: 1 1 200px;
+    flex: 1 1 12.5rem;
     border-top: 2px solid var(--border);
     padding-top: 0.75rem;
 }
@@ -122,7 +120,7 @@ main a {
 }
 
 .skill-group {
-    flex: 1 1 140px;
+    flex: 1 1 9rem;
 }
 
 .skill-group-main h3 {
